@@ -22,13 +22,16 @@
 
 [**View the Coin Hopper repository**](https://github.com/guardian6b-lgtm/coin-hopper) · [**Windows v1.0.0 release**](https://github.com/guardian6b-lgtm/coin-hopper/releases/tag/v1.0.0)
 
-### 🖼️ See how Coin Hopper has evolved
+### 🎞️ Coin Hopper — Original vs Expanded
 
-[**Explore the Coin Hopper development showcase →**](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md)
+**[Explore the full THEN & NOW showcase →](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md)**
 
-[![Expanded Coin Hopper — Skyline Summit development screenshot](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-6-spawn-fixture.png)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md)
+| **OG public v1.0.0 — unchanged** | **Expanded Stage H — unreleased preview** |
+| :---: | :---: |
+| [![Actual original Coin Hopper level with basic OG Hopper](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-sunny-meadow.png)](https://guardian6b-lgtm.github.io/coin-hopper/) | [![Expanded Sunny Meadow screenshot from a documented Stage H development build](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-1-spawn-fixture.png)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md) |
+| [**Play the original**](https://guardian6b-lgtm.github.io/coin-hopper/) | [**See all three before-and-after level comparisons**](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md) |
 
-*Screenshot: unreleased Stage H development capture, October 2026. The public Play link still opens the original three-level game.*
+*The left image is a true capture from the untouched original game; the right is a later development milestone. Newer R6-F1D artwork and footage are not yet released.*
 
 ### 🧩 What we're building
 
