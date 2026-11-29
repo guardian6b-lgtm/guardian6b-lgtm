@@ -22,6 +22,14 @@
 
 [**View the Coin Hopper repository**](https://github.com/guardian6b-lgtm/coin-hopper) · [**Windows v1.0.0 release**](https://github.com/guardian6b-lgtm/coin-hopper/releases/tag/v1.0.0)
 
+### 🖼️ See how Coin Hopper has evolved
+
+[**Explore the Coin Hopper development showcase →**](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md)
+
+[![Expanded Coin Hopper — Skyline Summit development screenshot](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-6-spawn-fixture.png)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md)
+
+*Screenshot: unreleased Stage H development capture, October 2026. The public Play link still opens the original three-level game.*
+
 ### 🧩 What we're building
 
 Serrano Development brings together original game design, interactive storytelling, practical software tools, and thoughtful AI-assisted development workflows. The goal is software that's enjoyable to use and built to keep improving.
