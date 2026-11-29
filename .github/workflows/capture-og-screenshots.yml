@@ -1,0 +1,68 @@
+name: Capture original Coin Hopper v1.0.0 screenshots
+on:
+  push:
+    paths:
+      - ".github/workflows/capture-og-screenshots.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out showcase repository
+        uses: actions/checkout@v4
+      - name: Check out original public game at its immutable release
+        uses: actions/checkout@v4
+        with:
+          repository: guardian6b-lgtm/coin-hopper
+          ref: v1.0.0
+          path: original-game
+          persist-credentials: false
+      - name: Install browser for authentic screenshots
+        run: |
+          cd original-game
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Capture true original levels 1 to 3, with original hero
+        run: |
+          python3 -m http.server 8765 --directory original-game > /tmp/coinhopper-og-server.log 2>&1 &
+          node <<'NODE'
+          const { chromium } = require('./original-game/node_modules/playwright');
+          const fs = require('fs');
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const page = await browser.newPage({viewport: {width:960,height:540}, deviceScaleFactor:1});
+            const errors = [];
+            page.on('pageerror', e => errors.push(String(e)));
+            await page.goto('http://127.0.0.1:8765/', {waitUntil:'load', timeout:30000});
+            await page.waitForFunction(() => typeof startLevel === 'function');
+            fs.mkdirSync('showcase/images', {recursive:true});
+            for (const [i,name] of ['sunny-meadow','brick-hills','starry-night'].entries()) {
+              await page.evaluate((level) => {
+                startLevel(level);
+                pl.inv=0;
+                pl.vx=0;
+                pl.vy=0;
+                pl.ground=true;
+              }, i);
+              await page.waitForTimeout(180);
+              await page.locator('#c').screenshot({path:'showcase/images/og-v100-'+name+'.png'});
+              console.log('Saved authentic v1.0.0 level', i+1, name);
+            }
+            await browser.close();
+            if(errors.length) throw new Error('Game page errors: '+errors.join(', '));
+          })().catch(e => {console.error(e);process.exit(1);});
+          NODE
+      - name: Commit authentic release captures without touching the game repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add showcase/images/og-v100-*.png
+          if git diff --cached --quiet; then
+            echo "Original captures already present and unchanged."
+          else
+            git commit -m "Capture true v1.0.0 OG gameplay screenshots for comparison"
+            git push
+          fi
