@@ -1,78 +1,96 @@
-# Coin Hopper — The Evolution 🎮
-
-> **Development showcase · Updated November 29, 2026**  
-> **Play the original now; preview what's being built next.** The screenshots below come from a documented **October 2026 Stage H development candidate**, not a released game or the newest local R6-F1D playtest. Content may change.
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-6-spawn-fixture.png" alt="Coin Hopper expanded development screenshot — Skyline Summit" width="860" />
 
-  **Five heroes. Six planned levels. A much bigger adventure.**
+# 👑 COIN HOPPER — THEN & NOW
 
-  [▶ **PLAY THE ORIGINAL (LIVE)**](https://guardian6b-lgtm.github.io/coin-hopper/) · [**PROJECT REPOSITORY**](https://github.com/guardian6b-lgtm/coin-hopper) · [**WINDOWS v1.0.0**](https://github.com/guardian6b-lgtm/coin-hopper/releases/tag/v1.0.0)
+**See where the adventure began—and how it's growing.**
+
+**[🎮 PLAY THE ORIGINAL PUBLIC RELEASE](https://guardian6b-lgtm.github.io/coin-hopper/)** · **[VIEW THE GAME REPOSITORY](https://github.com/guardian6b-lgtm/coin-hopper)** · **[WINDOWS v1.0.0](https://github.com/guardian6b-lgtm/coin-hopper/releases/tag/v1.0.0)**
+
 </div>
 
+> **What you can play today:** the original three-level Coin Hopper.  
+> **What you can preview below:** authentic screenshot evidence from later, unreleased development milestones. These are not the current public game. Newer local R6-F1D development work is ongoing and is **not yet published as a playable beta**.
+
 ---
 
-## Two versions, two very different experiences
+## 1. The real OG — original release, untouched
 
-| **Coin Hopper Classic — available today** | **Expanded Coin Hopper — in development** |
-| :-- | :-- |
-| Original **three-level** browser/Windows release | Expanded **six-level** adventure under owner review |
-| Simple original scenery and platforming | Richer illustrated worlds, depth, effects and more varied encounters |
-| [**Play the original**](https://guardian6b-lgtm.github.io/coin-hopper/) | **Preview below — not publicly playable yet** |
+This is **Coin Hopper v1.0.0**, captured directly from the preserved original release source at the start of each of its three levels. It uses the **original basic Hopper**, original environment art, original HUD and original gameplay renderer. No later hero sprite or edited background was substituted.
 
-**Important:** The live Play button opens the original release. It does **not** launch the expanded preview.
+![Authentic original Coin Hopper v1.0.0 — Sunny Meadow, original Hopper and scenery](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-sunny-meadow.png)
 
-## How the game has evolved
+**Original Sunny Meadow — the simple pink OG Hopper, brick platforms and green hills.** Unlike our previous showcase, this is not a “before” screenshot from a later development stage.
 
-These are **real captured screenshots from the public Stage H development record**. The BEFORE images are the *earlier Stage G development baseline*, not screenshots of today's three-level public release.
+## 2. Level-by-level: the actual original vs the expanded development
 
-| Earlier development baseline (Stage G) | Expanded Stage H development capture |
-| :--: | :--: |
-| ![Level 1 earlier development capture](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/before-level-1-spawn-fixture.png) | ![Level 1 expanded development capture](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-1-spawn-fixture.png) |
-| Earlier Level 1 castle/scenery | Richer Level 1 castle and environment |
-| ![Earlier development Guardian](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/before-guardian-fixture-960x540.png) | ![Expanded development Guardian](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-guardian-fixture-960x540.png) |
-| Earlier Guardian encounter | Reworked stone-themed Guardian encounter |
+Both columns show **real game-rendered images**, not concept illustrations or Photoshop approximations.
 
-## Six worlds under development
+| **ORIGINAL v1.0.0 — playable today** | **EXPANDED Stage H — development capture, October 2026** |
+| :---: | :---: |
+| ![Original Sunny Meadow with OG Hopper](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-sunny-meadow.png) | ![Expanded Sunny Meadow Stage H](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-1-spawn-fixture.png) |
+| **Level 1 — Sunny Meadow (OG)** | **Level 1 — Sunny Meadow (expanded)** |
+| ![Original Brick Hills with OG Hopper](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-brick-hills.png) | ![Expanded Brick Hills Stage H](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-2-spawn-fixture.png) |
+| **Level 2 — Brick Hills (OG)** | **Level 2 — Brick Hills (expanded)** |
+| ![Original Starry Night with OG Hopper](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-starry-night.png) | ![Expanded Starry Night Stage H](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-3-spawn-fixture.png) |
+| **Level 3 — Starry Night (OG)** | **Level 3 — Starry Night (expanded)** |
+
+*These are the authentic level-start scenes from different versions, not pixel-aligned camera shots. The later development layouts, UI and backgrounds differ.*
+
+## 3. The expansion adds three more worlds
+
+The original public game had **three levels**, not six. There are therefore **no OG screenshots** of levels 4, 5 or 6. These are the new level environments demonstrated in the Stage H development milestone.
 
 <table>
-<tr><td><img src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-1-spawn-fixture.png" alt="Sunny Meadow" width="420"/><br/><b>1. Sunny Meadow</b></td><td><img src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-2-spawn-fixture.png" alt="Brick Hills" width="420"/><br/><b>2. Brick Hills</b></td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-3-spawn-fixture.png" alt="Starry Night" width="420"/><br/><b>3. Starry Night</b></td><td><img src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-4-spawn-fixture.png" alt="Moonlit Gardens" width="420"/><br/><b>4. Moonlit Gardens</b></td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-5-spawn-fixture.png" alt="Crystal Caverns" width="420"/><br/><b>5. Crystal Caverns</b></td><td><img src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-6-spawn-fixture.png" alt="Skyline Summit" width="420"/><br/><b>6. Skyline Summit</b></td></tr>
+<tr>
+<td align="center" width="50%"><img alt="Stage H Moonlit Gardens" src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-4-spawn-fixture.png"/><br/><b>4. Moonlit Gardens</b></td>
+<td align="center" width="50%"><img alt="Stage H Crystal Caverns" src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-5-spawn-fixture.png"/><br/><b>5. Crystal Caverns</b></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img alt="Stage H Skyline Summit" src="https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-6-spawn-fixture.png" width="720"/><br/><b>6. Skyline Summit</b></td>
+</tr>
 </table>
 
-## Meet the heroes
+## 4. Beyond Stage H: the illustrated-world art direction
+
+Our development didn't stop at the screenshots above. More recent work explored richer illustrated scenery and new character presentation.
+
+![Coin Hopper illustrated-world prototype — unreleased development art](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/a7a34c29b6a4548c24f237d80ebe846c30232598/docs/screenshots/sunny-meadow/illustrated-960x540.png)
+
+*Authentic illustrated Sunny Meadow prototype screenshot from the separately preserved R6-E1 development branch. This is **not** a screenshot of the original release or a claim that the newest R6-F1D build is public.*
+
+## 5. Updated heroes, companions and Stone Guardian — still in development
+
+The ongoing work includes redesigned playable hero artwork, expanded animation and expressions, cooperative AI companion behavior, new environmental presentation and a substantially more ambitious Stone Guardian finale.
 
 | Hero | Signature ability |
-| --- | --- |
-| **Hopper** 👑 | Crown Slam |
-| **Minty** 🌱 | Vine Snare |
-| **Ember** 🔥 | Fireball |
-| **Nova** ⭐ | Star Glide |
-| **Bolt** ⚡ | Chain Lightning |
+| :--- | :--- |
+| 👑 **Hopper** | Crown Slam |
+| 🌱 **Minty** | Vine Snare |
+| 🔥 **Ember** | Fireball |
+| ⭐ **Nova** | Star Glide |
+| ⚡ **Bolt** | Chain Lightning |
 
-The development direction also includes companion support, improved character presentation, larger environments, and a multi-phase Stone Guardian finale. **Not all features shown in concepts are finished or available in public builds.**
+**Stone Guardian** is part of the expanded six-level direction. The earliest OG game **did not include this Guardian encounter**, so an “OG Guardian versus new Guardian” screenshot would be misleading.
 
-## Where development stands
+![Early expanded-development Guardian encounter, Stage H—not final boss artwork](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-guardian-fixture-960x540.png)
 
-The Stage H screenshots above are a **documented October 2026 development milestone**. Work has continued in newer **R6-F1D local playtests**, including upgraded character masters, companion behavior and ongoing animation/boss improvements. Those newer builds are **not released** and aren't represented by every Stage H image here.
+*Historical development capture. The newer three-form Guardian concepts, arena revisions, transformations and Hopper animation pilots are undergoing separate owner review; do not mistake this earlier picture for the final R6-F1D artwork.*
 
-- ✅ **Publicly playable:** Classic three-level browser game.
-- 🧪 **Demonstrated in development:** Expanded environments, five heroes and six-level progression concepts and implementations.
-- 🚧 **Still being refined:** Character animation, facial expressions, Guardian forms/transformations, arena and encounter balance, and mobile-device acceptance.
-- 🎬 **New gameplay reel:** A curated recording is being prepared. No unreleased build or video is published here yet.
+## 6. Release status
 
-The goal is to share genuine progress **without implying an unfinished build is a finished release**.
+- **Playable today:** the original Coin Hopper browser game, plus its v1.0.0 Windows release.
+- **Shown here:** authentic screenshots from the original release and subsequent documented development milestones.
+- **Not yet public:** the latest owner-tested R6-F1D builds, final character animations and Guardian transformations.
+- **Coming next:** a separately reviewed gameplay trailer featuring newer development captures.
 
 ---
 
 <div align="center">
 
-### Want to try Coin Hopper?
+### The original is just the beginning.
 
-[**PLAY THE ORIGINAL**](https://guardian6b-lgtm.github.io/coin-hopper/) · [**FOLLOW DEVELOPMENT**](https://github.com/guardian6b-lgtm/coin-hopper)
+**[PLAY THE OG COIN HOPPER](https://guardian6b-lgtm.github.io/coin-hopper/)** · **[FOLLOW DEVELOPMENT ON GITHUB](https://github.com/guardian6b-lgtm/coin-hopper)**
 
-<sub>Serrano Development · Original games and interactive experiences</sub>
+<sub>© Serrano Development · Screenshots reflect distinct dated stages; features may change.</sub>
 
 </div>
