@@ -13,16 +13,25 @@
 
 ---
 
-## ✨ Featured visual evolution — Sunny Meadow
+## 🎨 Featured showcase — three worlds, an incredible transformation
 
-The contrast is the story: from the **simple original v1.0.0** to an **illustrated-world prototype**, captured from real game builds.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Coin_Hopper_Then_vs_Now_GitHub_Optimized.jpg" alt="Coin Hopper The Evolution — three side-by-side comparisons from real game captures: original Sunny Meadow versus illustrated Sunny Meadow; earlier Moonlit Gardens versus illustrated Moonlit Gardens; earlier Crystal Caverns versus illustrated Crystal Caverns." width="1100" />
 
-| **BEFORE · ORIGINAL PUBLIC GAME** | **AFTER · ILLUSTRATED DEVELOPMENT** |
-| :---: | :---: |
-| ![Unmodified OG Hopper on Sunny Meadow's original hills and platforms](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-sunny-meadow.png) | ![Illustrated Sunny Meadow prototype with elaborate landscape and castle](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/a7a34c29b6a4548c24f237d80ebe846c30232598/docs/screenshots/sunny-meadow/illustrated-960x540.png) |
-| Original flat-color hills, simple platforms, and OG Hopper | Detailed illustrated landscape, castle, waterfalls, and environmental depth |
+  **COIN HOPPER: THE EVOLUTION — real in-game comparisons**
+</div>
 
-**Next featured artwork: three-world comparison collage.** The image pairs Sunny Meadow, Moonlit Gardens, and Crystal Caverns in a single visual retrospective. Level 1 is **original release versus illustrated development**; Levels 4 and 5 are **earlier expanded-stage development versus newer illustrated development**. The full collage has been prepared for publication; it will be added here once its binary image asset has been uploaded.
+From the first simple green hills and original Hopper to richly illustrated castles, moonlit gardens and luminous crystal caves, these comparisons show just how far the game's visual presentation has progressed.
+
+| World | **Left: THEN** | **Right: NOW** |
+| :-- | :-- | :-- |
+| **Level 1 · Sunny Meadow** | **Original public v1.0.0** — the untouched OG Hopper, green hills and basic platforms | **Unreleased illustrated-world prototype** — detailed countryside, castle and waterfalls |
+| **Level 4 · Moonlit Gardens** | **Earlier expanded development build** — flat-color scenery | **Later illustrated development** — atmospheric night garden and layered scenery |
+| **Level 5 · Crystal Caverns** | **Earlier expanded development build** — simple crystal platforms | **Later illustrated development** — detailed cave environment and crystalline depth |
+
+**Release clarity:** Levels 4 and 5 did **not** exist in the original three-level release, so those two rows compare *earlier vs. later development*, not OG vs. released gameplay. All six images come from game captures; the illustrated material is **not available in the public playable version**. The newest local R6-F1D work is still undergoing owner testing and is not represented as a release here.
+
+[**🎮 Play the untouched original**](https://guardian6b-lgtm.github.io/coin-hopper/) · [**Browse Coin Hopper development**](https://github.com/guardian6b-lgtm/coin-hopper)
 
 ---
 
