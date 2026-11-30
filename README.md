@@ -22,16 +22,21 @@
 
 [**View the Coin Hopper repository**](https://github.com/guardian6b-lgtm/coin-hopper) · [**Windows v1.0.0 release**](https://github.com/guardian6b-lgtm/coin-hopper/releases/tag/v1.0.0)
 
-### 🎞️ Coin Hopper — Original vs Expanded
+### ✨ Coin Hopper — The Visual Evolution
 
-**[Explore the full THEN & NOW showcase →](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md)**
+**From a simple original platformer to an illustrated adventure.** The comparison below uses the genuine, untouched OG game on the left and a real unreleased illustrated-world development screenshot on the right. This is how dramatically our game's visual direction has evolved.
 
-| **OG public v1.0.0 — unchanged** | **Expanded Stage H — unreleased preview** |
+| **THEN — Original Coin Hopper v1.0.0** | **NOW — Illustrated-world development prototype** |
 | :---: | :---: |
-| [![Actual original Coin Hopper level with basic OG Hopper](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-sunny-meadow.png)](https://guardian6b-lgtm.github.io/coin-hopper/) | [![Expanded Sunny Meadow screenshot from a documented Stage H development build](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/8f349cf921f968edf1f22c3f213ae8b108155f40/docs/screenshots/stage-h/after-level-1-spawn-fixture.png)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md) |
-| [**Play the original**](https://guardian6b-lgtm.github.io/coin-hopper/) | [**See all three before-and-after level comparisons**](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md) |
+| ![Actual original Coin Hopper v1.0.0 with basic Hopper and original green hills](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/og-v100-sunny-meadow.png) | ![Unreleased illustrated Sunny Meadow prototype showing upgraded castle and natural scenery](https://raw.githubusercontent.com/guardian6b-lgtm/coin-hopper/a7a34c29b6a4548c24f237d80ebe846c30232598/docs/screenshots/sunny-meadow/illustrated-960x540.png) |
+| **The original basic Hopper, simple hills, and original brick platforms.** | **Illustrated castle, waterfalls, landscapes, and richer environmental depth.** |
 
-*The left image is a true capture from the untouched original game; the right is a later development milestone. Newer R6-F1D artwork and footage are not yet released.*
+**[Explore the full Coin Hopper evolution showcase — authentic screenshots, level comparisons, and development milestones](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/COIN_HOPPER.md)**
+
+Our next featured collage will pair **Sunny Meadow**, **Moonlit Gardens**, and **Crystal Caverns** using side-by-side images from actual game builds. Levels 4 and 5 were added *after* the original three-level release, so those comparisons are **earlier development vs newer illustrated development**, not OG release vs new.
+
+*The currently playable public build remains the original three-level release. The illustrated prototype and latest R6-F1D development builds are not public releases.*
+
 
 ### 🧩 What we're building
 
