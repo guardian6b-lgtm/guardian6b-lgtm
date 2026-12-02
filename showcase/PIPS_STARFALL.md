@@ -2,95 +2,109 @@
 
 # 🌙 PIP'S STARFALL — THE SHATTERED MOON
 
-**Four heroes. Six shattered fragments. One sky to restore.**
+**Four heroes · Six Moonheart fragments · One sky to restore**
 
-An original, family-friendly 16-bit adventure for Sega Genesis / Mega Drive.
+An original, family-friendly **16-bit Sega Genesis / Mega Drive adventure** from Serrano Development.
 
 **[← BACK TO SERRANO DEVELOPMENT](https://github.com/guardian6b-lgtm)** · **[EXPLORE COIN HOPPER](COIN_HOPPER.md)**
 
 </div>
 
-> **Development showcase — December 2026.** Pip's Starfall is an unreleased proprietary game. The screenshots below show real earlier game footage, not a public download or the latest four-hero build. A newer eight-stage adventure candidate has been built and tested; release and physical-hardware approval remain pending.
+> **Development preview — December 1, 2026.** The four-hero, two-world game is playable in private development builds, not publicly released. The new title screen pictured below is a **proposed B2 prototype**, locally tested but not yet integrated into the normal ROM. No public ROM, source download or physical-handheld approval is offered here.
 
 ---
 
-## ✨ Featured showcase — the early adventure
+## ✨ Latest preview — the four heroes together
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Early_Adventure_Showcase.jpg" alt="Four authentic V3-A2 Pip's Starfall captures: Mira traversing Starlight Meadow, the second catch-stars arena, Starfall Rush, and the World 1 progress map." width="1100" />
+  <img src="https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Four_Hero_Title_B2.png" alt="Authentic frame from the proposed animated title showing Pip, Mira, Rivet and Flick together, the Shattered Moon logo and readable menu." width="640" />
 
-  **PIP'S STARFALL: THE EARLY ADVENTURE — real game captures**
+  **THE FOUR-HERO TITLE — proposed B2 development capture**
 </div>
 
-These historical images come from the recorded V3-A2 playthrough and progress-map capture preserved in the November 20, 2026 character and world reference guide. The collage presents the game as it looked at that milestone, with labels added outside the captured frames.
+This still comes from the **actual 20-second Sega Genesis title-screen recording**, not generated concept art. Pip, Mira, Rivet and Flick appear together and animate in turn while the logo and menu remain legible. The public image is a compact, pixel-art-friendly copy of the capture.
 
-| Scene | What the early game demonstrates |
-| :-- | :-- |
-| **Starlight Meadow — traversal** | Moonlit landscapes, platforming, collectibles and lantern objectives |
-| **Starlight Meadow — Arena 2** | Falling stars, meteor warnings and arcade-inspired collection |
-| **Starfall Rush** | A timed catch-and-dodge challenge |
-| **World 1 progress map** | Stage progression and the six-fragment Moonheart adventure |
+The proposed title was optimized to avoid four animation frames uploading at once. Local tests measured a **1,425-byte peak transfer frame**, down from 2,985 bytes in the earlier title prototype, with **no dropped frames** in Genesis Plus GX or PicoDrive over the measured title loops. These results describe the *local title proposal*—they do not mean it has shipped.
 
-*The latest four-character title screen, updated hero art and World 2 screenshots are not represented by these older images.*
+### Meet the crew
+
+| Hero | Character identity | Play style |
+| :-- | :-- | :-- |
+| **Pip — Astral Starling** | A recognizable bird adventurer with a feather crest and signature scarf | Balanced running, jumps and star-catching |
+| **Mira — Moon Rabbit** | A rabbit explorer whose cape opens into a glide wing | Higher jumps and **Moon Float** |
+| **Rivet — Repair Bot** | A distinctive azure-and-brass hovering mechanical companion | Slower, deliberate control; **thruster hover** and **stars-only magnet** |
+| **Flick — Comet Sprite** | A glowing comet spark with an expressive flame tail | Fast movement and a once-per-jump **Comet Dash** |
+
+The four heroes are more than cosmetic variants. Rivet rewards precision and positioning; Flick emphasizes speed; Mira's glide and Pip's balanced handling give players different routes through the same worlds. **All four are selectable in the private Milestone A development ROM.**
 
 ---
 
-## 1. The story
+## 1. The story — why the moon shattered
 
-One night, a mysterious comet strikes the moon, fracturing the Moonheart into six fragments. Stars, meteors and celestial debris begin falling toward the world below.
+A mysterious comet strikes the Moonheart, fracturing it into **six fragments** and scattering stars, lunar rock and other celestial debris into the world below.
 
-Pip and his friends set out to recover the missing fragments, explore new worlds and uncover the cause of the catastrophe. Their adventure blends classic platforming, star collection, environmental challenges and boss encounters.
+The team must recover the pieces, cross six planned worlds, survive each world's hazards and learn what caused the comet's flight. The adventure aims for mystery and empathy rather than a purely destructive final confrontation.
 
-## 2. Meet the four heroes
+## 2. Explore the worlds
 
-The latest four-hero Adventure candidate introduces four distinct playable characters. This is a development milestone, not a public release.
+**Two worlds and eight stages are built** in the private development candidates. Worlds 3–6 are design plans, not playable levels.
 
-| Hero | Identity | Signature play style |
+| World | In-game stages | Finale / status |
 | :-- | :-- | :-- |
-| **Pip — Astral Starling** | A spacefaring bird with a signature scarf | Balanced movement, jumping and star collection |
-| **Mira — Moon Rabbit** | A rabbit explorer with a flowing cape | Higher jumping and Moon Float |
-| **Rivet — Repair Bot** | A teal-and-brass mechanical companion | Thruster hover and magnetic star collection |
-| **Flick — Comet Sprite** | A living comet spark | Midair comet dash |
+| **World 1 — Starlight Meadow** | **1-1** Starlight Meadow · **1-2** Moonpetal Hills · **1-3** Comet Trail · **1-4** Fallen Star Crater | Boulderback, fragment 1; playable development build |
+| **World 2 — Crystal Caverns** | **2-1** Glimmer Grotto · **2-2** Dark Hollow · **2-3** Cave-In Run · **2-4** Golem's Hollow | Crystal Golem, fragment 2; playable development build |
+| **World 3 — Skyfall Heights** | Planned aerial challenges and falling debris | Not built |
+| **World 4 — Orbital Graveyard** | Planned wreckage, low gravity and electrical hazards | Not built |
+| **World 5 — The Broken Moon** | Planned fractured terrain and gravity shifts | Not built |
+| **World 6 — Moonheart Nexus** | Planned final journey to restore the Moonheart | Not built |
 
-The newer animated title-screen prototype is being developed to bring the full cast together. Final visuals, animation and release presentation remain subject to review.
+The adventure combines character-specific traversal with star-catching objectives, meteor telegraphs, collapsing platforms that respond to the player's weight, glowing cave hazards and distinctive bosses.
 
-## 3. Two ways to play
+## 3. Play the adventure your way
 
 | Mode | Experience |
 | :-- | :-- |
-| **Adventure** | Explore stages, complete objectives, discover optional collectibles, face bosses and restore Moonheart fragments. |
-| **Arcade** | Catch falling stars, dodge celestial debris, build combos and chase high scores. |
+| **Adventure Mode** | Choose a hero, complete stages, light lanterns, find optional items, defeat bosses and restore fragments |
+| **Arcade Mode** | Catch falling stars, dodge meteors, build combos and improve high scores |
+| **Kids / Normal** | More forgiving hearts and hazards for younger players, or a more demanding run |
 
-Kids and Normal difficulty options are designed to make the game approachable for younger players while offering more demanding challenges.
+The game uses a three-button Genesis controller: D-pad to move, A/B/C to jump, START to pause. Pressing jump again while airborne triggers the selected hero's special ability when available.
 
-## 4. Explore the worlds
+## 4. Authentic development, measurable progress
 
-The planned adventure spans six worlds. Two worlds and eight stages have been built across the development milestones.
+Pip's Starfall is a **native Genesis cartridge ROM made in C with SGDK**, not an HTML game styled to resemble the 1990s.
 
-| World | Setting | Development status |
-| :-- | :-- | :-- |
-| **1 · Starlight Meadow** | Moonlit grasslands, lanterns, keys, storm chases and Boulderback | Four stages built |
-| **2 · Crystal Caverns** | Luminous crystals, dark passages, cave-in hazards and Crystal Golem | Four stages built in review candidate |
-| **3 · Skyfall Heights** | Winds, aerial platforms and falling debris | Planned |
-| **4 · Orbital Graveyard** | Low gravity, wreckage and electrical hazards | Planned |
-| **5 · The Broken Moon** | Shattered lunar terrain and shifting gravity | Planned |
-| **6 · Moonheart Nexus** | The concluding journey to restore the moon | Planned |
+- **Four-hero playable milestone:** GitHub Actions [full regression run 46338825345](https://github.com/guardian6b-lgtm/pips-starfall/actions/runs/46338825345) passed all six jobs on November 30, 2026, including ROM integrity, regression shards, replays and save compatibility. The development repo remains **private**, so some CI details may require authorized access.
+- **Four-hero title proposal:** B2's local Genesis Plus GX and PicoDrive tests reported zero dropped frames and a 1,425-byte peak during measured title frames. It is *separate* from that passing four-hero gameplay build.
+- **Save integrity:** Normal and diagnostic development ROMs use separate save identities, and previous reviewed ROMs remain preserved.
+- **Physical test pending:** The **SF3500 handheld** was expected December 6, 2026. Emulator results alone do not establish successful execution on that device.
 
-The four-stage Starlight Meadow baseline is preserved. The expanded two-world build and four-hero milestone are separate development candidates.
+Automated tests provide confidence in repeatable behavior; final art, feel, audio and hardware compatibility still require hands-on approval.
 
-## 5. Authentic 16-bit game development
+---
 
-Pip's Starfall is built as a native Sega Genesis / Mega Drive cartridge game using **C and SGDK**, rather than a modern browser game with a retro filter. Its pixel-art visuals, controller-based gameplay and music are designed around the console's capabilities.
+## 5. Look back — the early adventure
 
-The development process includes emulator-based testing, ROM integrity verification, saved-game compatibility checks and hardware-aware rendering. Successful automated checks have been recorded for the four-hero candidate, but they do not establish physical-console compatibility or owner release approval.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Early_Adventure_Showcase.jpg" alt="Four genuine early V3-A2 gameplay and map captures showing Starlight Meadow traversal, an arena, Starfall Rush and the progress map." width="920" />
 
-## 6. Development and release status
+  **THEN — the early Starlight Meadow adventure (V3-A2)**
+</div>
 
-- **Shown here:** genuine early development footage and the progress-map capture.
-- **Built in development:** two worlds, eight stages, four selectable heroes in the latest Adventure candidate.
-- **Newer local prototype:** animated four-hero title screen, pending review and public-ready screenshots.
-- **Planned:** further worlds and final release presentation.
-- **Availability:** no public ROM or playable download is being offered through this showcase.
+These are genuine historical game captures, kept as a **then-and-now** reference. They show the original Starlight Meadow traversal, star-catching arenas, Starfall Rush and the six-world progress map. They are **not** screenshots of the later Crystal Caverns or the latest four-hero title.
+
+| Earlier scene | What it introduced |
+| :-- | :-- |
+| Starlight Meadow traversal | Moonlit paths, parallax scenery, collectibles and lanterns |
+| Star-catching arena | Falling stars and learnable hazards |
+| Starfall Rush | A timed catch-and-dodge challenge |
+| World map | The six-fragment Moonheart journey |
+
+## 6. What's next
+
+We are refining and reviewing the private development builds before any public ROM release. Next goals include final owner approval of the four-hero presentation, a physical SF3500 test, and eventual expansion into **Skyfall Heights**.
+
+**What you can see here:** authentic game development stills and the latest proposed team title. **What you cannot download here:** the private ROMs, source, or a finished commercial release.
 
 ---
 
@@ -98,8 +112,8 @@ The development process includes emulator-based testing, ROM integrity verificat
 
 ### Every star brings the moon one step closer to whole.
 
-**[BACK TO SERRANO DEVELOPMENT](https://github.com/guardian6b-lgtm)** · **[EXPLORE COIN HOPPER](COIN_HOPPER.md)**
+**[← BACK TO SERRANO DEVELOPMENT](https://github.com/guardian6b-lgtm)** · **[EXPLORE COIN HOPPER](COIN_HOPPER.md)**
 
-<sub>© Serrano Development · Proprietary game in development · Showcase images reflect historical milestones; features may change.</sub>
+<sub>© 2026 Serrano Development · Original proprietary game in development · Captures are from identified development milestones.</sub>
 
 </div>

@@ -36,17 +36,22 @@
 
 ### 🌙 Featured game — Pip's Starfall: The Shattered Moon
 
-**An original 16-bit Sega Genesis / Mega Drive adventure.** A comet has fractured the Moonheart, scattering six fragments across the stars. Join Pip and friends as they catch falling stars, dodge celestial debris, explore colorful worlds and restore the moon.
+**Four heroes. Six shattered fragments. One sky to restore.**
 
-- **Four heroes in the latest development candidate:** Pip, Mira, Rivet and Flick.
-- **Two ways to play:** Story-driven Adventure Mode and replayable Arcade Mode.
-- **Authentic retro development:** Built as a native Genesis / Mega Drive cartridge game using C and SGDK.
+An original, family-friendly **Sega Genesis / Mega Drive** adventure, built as a native 16-bit cartridge game. A mysterious comet fractures the Moonheart; Pip and his companions set out to recover the pieces across six planned worlds.
 
-[![Pip's Starfall — authentic early Starlight Meadow gameplay and world-map screenshots](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Early_Adventure_Showcase.jpg)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)
+[![Pip's Starfall four-hero animated-title proposal — authentic captured game frame featuring Pip, Mira, Rivet and Flick](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Four_Hero_Title_B2.png)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)
 
-**[🖼️ Explore the Pip's Starfall showcase](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)**
+**Meet the team:** **Pip**, an Astral Starling and balanced explorer · **Mira**, a Moon Rabbit with her Moon Float · **Rivet**, a precision-oriented repair bot with star magnet and thruster hover · **Flick**, a living comet spark with an air dash.
 
-*Historical V3-A2 game captures. Newer two-world, four-hero development work and an animated title-screen prototype are not publicly released. The game's development repository and ROMs remain private.*
+- **Eight developed stages:** World 1, Starlight Meadow, and World 2, Crystal Caverns, including Boulderback and Crystal Golem.
+- **Four playable heroes:** Tested in Kids and Normal modes with character-specific movement and abilities.
+- **Two modes:** Adventure and score-chasing Arcade.
+- **Hardware-aware development:** C / SGDK, pixel animation and music designed for actual Genesis constraints; full GitHub regression passed for the four-hero development candidate.
+
+**[🖼️ Explore the updated Pip's Starfall showcase](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)**
+
+*The image is a frame from the **B2 proposed animated-title prototype**, not a released game screenshot. The four-hero adventure candidate passed CI but is still private and unmerged; neither a public ROM nor SF3500 hardware approval is claimed.*
 
 ### 🧩 What we're building
 
