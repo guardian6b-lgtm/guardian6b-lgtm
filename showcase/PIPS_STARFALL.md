@@ -17,12 +17,12 @@ An original, family-friendly **16-bit Sega Genesis / Mega Drive adventure** from
 ## ✨ Latest preview — the four heroes together
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Four_Hero_Title_B2.png" alt="Authentic frame from the proposed animated title showing Pip, Mira, Rivet and Flick together, the Shattered Moon logo and readable menu." width="640" />
+  <img src="https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Four_Hero_Title_B2_Sharp.png" alt="Authentic frame from the proposed animated title showing Pip, Mira, Rivet and Flick together, the Shattered Moon logo and readable menu." width="640" />
 
   **THE FOUR-HERO TITLE — proposed B2 development capture**
 </div>
 
-This still comes from the **actual 20-second Sega Genesis title-screen recording**, not generated concept art. Pip, Mira, Rivet and Flick appear together and animate in turn while the logo and menu remain legible. The public image is a compact, pixel-art-friendly copy of the capture.
+This still comes from the **actual 20-second Sega Genesis title-screen recording**, not generated concept art. Pip, Mira, Rivet and Flick appear together and animate in turn while the logo and menu remain legible. The public image is a crisp 4× nearest-neighbor enlargement of the authentic 320×224 Genesis capture; the individual game pixels remain intact.
 
 The proposed title was optimized to avoid four animation frames uploading at once. Local tests measured a **1,425-byte peak transfer frame**, down from 2,985 bytes in the earlier title prototype, with **no dropped frames** in Genesis Plus GX or PicoDrive over the measured title loops. These results describe the *local title proposal*—they do not mean it has shipped.
 

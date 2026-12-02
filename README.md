@@ -40,7 +40,7 @@
 
 An original, family-friendly **Sega Genesis / Mega Drive** adventure, built as a native 16-bit cartridge game. A mysterious comet fractures the Moonheart; Pip and his companions set out to recover the pieces across six planned worlds.
 
-[![Pip's Starfall four-hero animated-title proposal — authentic captured game frame featuring Pip, Mira, Rivet and Flick](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Four_Hero_Title_B2.png)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)
+[![Pip's Starfall four-hero animated-title proposal — authentic captured game frame featuring Pip, Mira, Rivet and Flick](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Four_Hero_Title_B2_Sharp.png)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)
 
 **Meet the team:** **Pip**, an Astral Starling and balanced explorer · **Mira**, a Moon Rabbit with her Moon Float · **Rivet**, a precision-oriented repair bot with star magnet and thruster hover · **Flick**, a living comet spark with an air dash.
 
