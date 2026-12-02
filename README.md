@@ -7,7 +7,7 @@
 
   Independent game and software development · Central Florida, USA
 
-  [Explore Coin Hopper](https://github.com/guardian6b-lgtm/coin-hopper) · [Play the public game](https://guardian6b-lgtm.github.io/coin-hopper/) · [Browse public repositories](https://github.com/guardian6b-lgtm?tab=repositories)
+  [Explore Coin Hopper](https://github.com/guardian6b-lgtm/coin-hopper) · [Play the public game](https://guardian6b-lgtm.github.io/coin-hopper/) · [Explore Pip's Starfall](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md) · [Browse public repositories](https://github.com/guardian6b-lgtm?tab=repositories)
 </div>
 
 ---
@@ -34,6 +34,20 @@
 
 *The newer illustrations and latest R6-F1D experiments are unreleased development work, not the version currently playable at the public link.*
 
+### 🌙 Featured game — Pip's Starfall: The Shattered Moon
+
+**An original 16-bit Sega Genesis / Mega Drive adventure.** A comet has fractured the Moonheart, scattering six fragments across the stars. Join Pip and friends as they catch falling stars, dodge celestial debris, explore colorful worlds and restore the moon.
+
+- **Four heroes in the latest development candidate:** Pip, Mira, Rivet and Flick.
+- **Two ways to play:** Story-driven Adventure Mode and replayable Arcade Mode.
+- **Authentic retro development:** Built as a native Genesis / Mega Drive cartridge game using C and SGDK.
+
+[![Pip's Starfall — authentic early Starlight Meadow gameplay and world-map screenshots](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/Pips_Starfall_Early_Adventure_Showcase.jpg)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)
+
+**[🖼️ Explore the Pip's Starfall showcase](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)**
+
+*Historical V3-A2 game captures. Newer two-world, four-hero development work and an animated title-screen prototype are not publicly released. The game's development repository and ROMs remain private.*
+
 ### 🧩 What we're building
 
 Serrano Development brings together original game design, interactive storytelling, practical software tools, and thoughtful AI-assisted development workflows. The goal is software that's enjoyable to use and built to keep improving.
@@ -42,7 +56,7 @@ Serrano Development brings together original game design, interactive storytelli
 
 ### 🛠️ Technologies
 
-`HTML5` · `JavaScript` · `Python` · `Node.js` · `Git` · `GitHub`
+`HTML5` · `JavaScript` · `C` · `SGDK` · `Python` · `Node.js` · `Git` · `GitHub`
 
 ### 🚧 More on the way
 
