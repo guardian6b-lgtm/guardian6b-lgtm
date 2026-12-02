@@ -1,0 +1,43 @@
+name: Render crisp Pip's Starfall title image (temporary)
+
+on:
+  push:
+    branches:
+      - fix/pips-title-hires-20261201
+    paths:
+      - .github/workflows/pips-title-render.yml
+      - showcase/images/Pips_Starfall_Title_test.png
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'Pillow==11.3.0'
+      - name: Upscale authentic Genesis frame without smoothing
+        run: |
+          python - <<'PY'
+          from PIL import Image
+          src = 'showcase/images/Pips_Starfall_Title_test.png'
+          dst = 'showcase/images/Pips_Starfall_Four_Hero_Title_B2_Sharp.png'
+          with Image.open(src) as image:
+              assert image.size == (320, 224), image.size
+              crisp = image.resize((1280, 896), Image.Resampling.NEAREST)
+              crisp.save(dst, format='PNG', optimize=True, compress_level=9)
+          PY
+      - name: Commit sharp image to review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add showcase/images/Pips_Starfall_Four_Hero_Title_B2_Sharp.png
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'assets: preserve Genesis pixels in a high-res title still'
+          git push origin HEAD:fix/pips-title-hires-20261201
