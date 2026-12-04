@@ -7,7 +7,7 @@
 
   Independent game and software development · Central Florida, USA
 
-  [Explore Coin Hopper](https://github.com/guardian6b-lgtm/coin-hopper) · [Play the public game](https://guardian6b-lgtm.github.io/coin-hopper/) · [Explore Pip's Starfall](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md) · [Browse public repositories](https://github.com/guardian6b-lgtm?tab=repositories)
+  [Explore Coin Hopper](https://github.com/guardian6b-lgtm/coin-hopper) · [Play the public game](https://guardian6b-lgtm.github.io/coin-hopper/) · [Explore Pip's Starfall](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md) · [WD Player UI Project](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/WD_PLAYER_UI.md) · [Browse public repositories](https://github.com/guardian6b-lgtm?tab=repositories)
 </div>
 
 ---
@@ -52,6 +52,21 @@ An original, family-friendly **Sega Genesis / Mega Drive** adventure, built as a
 **[🖼️ Explore the updated Pip's Starfall showcase](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/PIPS_STARFALL.md)**
 
 *The image is a frame from the **B2 proposed animated-title prototype**, not a released game screenshot. The four-hero adventure candidate passed CI but is still private and unmerged; neither a public ROM nor SF3500 hardware approval is claimed.*
+
+### 📺 Featured software — Serrano Family Media / WD Player UI Project
+
+**A legacy media player redesigned as a family-focused cinema interface, with local tools and measured hardware testing.**
+
+[![Illustrated architecture of the Serrano Family Media WD Player UI project](https://raw.githubusercontent.com/guardian6b-lgtm/guardian6b-lgtm/main/showcase/images/WD_Player_UI_Architecture.svg)](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/WD_PLAYER_UI.md)
+
+- **Cinema Blue:** Approved **Serrano Family Media v1.1** custom theme with original illustrations and branded screensaver.
+- **Real-device development:** Local SFM Remote Utility hardware-qualified across eight native controls.
+- **SFM Control Center:** A separate locally operated dashboard for navigation, media services, diagnostics, and recovery.
+- **Navigation Intelligence:** Camera-assisted recognition research with confidence gates; **not** an autonomous release.
+
+**[🖼️ Explore the WD Player UI showcase and development screens](https://github.com/guardian6b-lgtm/guardian6b-lgtm/blob/main/showcase/WD_PLAYER_UI.md)**
+
+*The gallery distinguishes actual hardware captures from theme previews and experimental dashboard builds. No WD firmware, private source code or public installer is provided.*
 
 ### 🧩 What we're building
 
