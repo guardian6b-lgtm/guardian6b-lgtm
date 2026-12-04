@@ -19,7 +19,7 @@ An independent interface-design and local-control engineering project from **Ser
 
 ![Conceptual overview of the WD Player UI project](images/WD_Player_UI_Architecture.svg)
 
-*Original architecture illustration; not an actual device capture. Genuine project screens and their exact development stages are shown below.*
+*Original architecture illustration; not an actual device capture. Selected development screens are shown below, with their milestones identified.*
 
 ### 1. The theme — Cinema Blue
 
@@ -29,23 +29,17 @@ An independent interface-design and local-control engineering project from **Ser
 
 The subsequent **SFM v1.1** package was approved and preserved as the theme baseline. Its focus is consistent presentation while retaining the native player interaction.
 
-### 2. Real hardware — the interface on the player
-
-![Authentic camera capture of Serrano Family Media running on the WD TV Live display](images/WD_UI_Live_Player_Hardware.jpg)
-
-**Actual device observation — November 8, 2026:** This is a cropped Windows Camera capture showing the theme running on the physical media player's display, with **Services** selected. Unlike the RC2 render above, this is evidence from live hardware. It is an example of the hardware-tested interface, not a synthetic mockup.
-
-### 3. Local tools — SFM Control Center
+### 2. Local tools — SFM Control Center
 
 ![Authentic SFM Control Center RC8 development interface screenshot](images/WD_UI_Control_Center_RC8.jpg)
 
 **Control Center RC8 development capture — November 8, 2026:** The approved **SFM Control Center** heading and **Serrano Family Media Streaming** banner, together with local navigation, remote and diagnostics categories. The capture shows a **Simulation** indicator; it does **not** imply continuous live player control. The published crop excludes local network addressing and device-specific records.
 
-### 4. The screensaver — branded details
+### 3. Hardware validation and screensaver work
 
-![SFM logo screensaver Test01 image preview](images/WD_UI_Screensaver_Test01.png)
+The Cinema Blue theme was tested on the physical WD TV Live player. **SFM Remote Utility 0.2.1** also reached its hardware-qualified baseline for eight native controls, with navigation and contextual-menu behavior checked against the actual screen.
 
-**Test01 artwork preview:** The SFM badge on a black background from an earlier screensaver test package. The actual project later demonstrated a bouncing SFM badge through a theme asset customization. This still image is **not** a recording of the moving screensaver.
+Separately, the project implemented a branded **bouncing SFM badge screensaver** through a theme-asset customization, which was physically tested and accepted. Actual device photos and screensaver test imagery are retained privately and are **not** part of this public showcase.
 
 ---
 
@@ -91,7 +85,7 @@ Some Home-screen recognition improved, but **individual selections remained belo
 
 The released public artifact here is **the showcase itself**, not downloadable device software. Future work includes efficient local snapshot regression testing, improving camera-based recognition without weakening safety thresholds, and making recovery steps repeatable.
 
-Visuals are authentic project assets, labeled by milestone: **RC2 theme preview**, **November 8 hardware photo**, **RC8 Control Center capture**, and **Test01 screensaver preview**. None should be confused with a finished autonomous media platform.
+The public gallery includes the **RC2 theme preview** and **RC8 Control Center development capture**, plus an original architecture illustration. Private hardware photos and screensaver test imagery are intentionally omitted. Neither the screenshots nor the illustration should be confused with a finished autonomous media platform.
 
 *WD TV Live and Western Digital are third-party product names. This is an independent project, not an official WD product or endorsement.*
 
